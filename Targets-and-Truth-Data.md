@@ -1,7 +1,11 @@
 The RespiNow Hub addresses both nowcasting and short-term forecasting of various epidemiological indicators.
 
+## Nowcasting and short-term forecasting
+
 - *Nowcasting* addresses the statistical correction of partial/preliminary data. It is common for real-time surveillance data to be completed or revised restrospectively. This is because by the time a new version of a surveillance data set is published, not all relevant reports will already have been received by the organization curating the data. Later versions of the data set will be updated with the additional information. Nowcasting typically, but not necessarily, corresponds to upward correction of data to account for delayed reports.
 - *Forecasting* concerns the future epidemiological development and thus time points for which not even partial data is currently available.
+
+## Indexing of weeks
 
 As submissions are due on Thursdays, but reporting weeks (i.e., the week definition used in RKI's surveillance data) are from Monday through Sunday, we require a convention on how to index the weeks:
 
@@ -11,3 +15,7 @@ As submissions are due on Thursdays, but reporting weeks (i.e., the week definit
 - The Sundays of following weeks, indexed by horizons 2, 3, ... correspond to further forecasting tasks. Forecasts are typically only feasible a few weeks into the future and we are not planning to display forecasts more than 4 weeks into the future (more likely focusing on 2 weeks ahead).
 
 Note that for some data sources (notably SurvStat) the data set available on Thursday already contains partial data for the ongoing week, i.e., contains a strongly incomplete data point which we label with the date of the following Sunday. Horizon 1 can then be treated like a nowcasting problem, even though the `target_end_date` is in the future.
+
+## Technical definition of nowcasting/forecasting targets
+
+In previous work on COVID-19 hospitalization nowcasting (see discussion in [Wolffram et al 2023](https://doi.org/10.1371/journal.pcbi.1011394)) we realized that there can be pitfalls in defining the exact prediction target in a nowcasting exercise. The reason is that data revisions can in principle continue indefinitely and it is unclear which later version of the data represents the actual target and should be used for evaluation. To ensure the well-definedness of the modelling task we therefore limit the maximum time over which data can be corrected. For all targets we will consider the data as published *4 weeks* after the respective Sunday as final (or, to be more precise, the data published on the Thursday 4 weeks and four days later). Nowcasts are thus only necessary for horizons 0 through -4 weeks. Note that this definition also applies to forecasting targets. Here, too, the goal is to predict, what the data will look like after four weeks of time to stabilize.
