@@ -11,3 +11,4 @@ Submission follows broadly the same principles as in the [European COVID-19 Fore
 
 - From then onward, you will just need to place appropriately named csv files into the respective folders and make a pull request.
 - Forecasts themselves are submitted as **csv files in a standardized format**. This differs slightly from the one used in the different Forecast Hubs and is detailed [here](https://github.com/KITmetricslab/RESPINOW-Hub/wiki/Submission-format).
+- Upon submission, [automated checks](https://github.com/KITmetricslab/RESPINOW-Hub/wiki/Validation-Checks) will run to make sure your files correspond to the technical requirements. If problems occur, hopefully informative error messages will be posted below your pull request.
