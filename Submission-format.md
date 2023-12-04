@@ -2,6 +2,8 @@
 
 Teams are asked to provide their forecasts in a quantile-based format (even though we also accept submissions containing only point forecasts). The tabular version of the data model is a simple, long-form data format, with the following required columns: `['location', 'age_group', 'forecast_date', 'target_end_date', 'horizon', 'type', 'quantile', 'value']`.
 
+Upon submission, [automated checks](https://github.com/KITmetricslab/RESPINOW-Hub/wiki/Validation-Checks) will run to make sure your files correspond to the technical requirements. If problems occur, hopefully informative error messages will be posted below your pull request.
+
 You can use existing forecast files in the [`submissions`](https://github.com/KITmetricslab/covid19-forecast-hub-de/tree/master/[data-processed](https://github.com/KITmetricslab/RESPINOW-Hub/tree/main/submissions)) folder as examples. The columns have to contain the following information:
 
 ### `location`
@@ -53,5 +55,3 @@ A value in `[0.025, 0.1, 0.25, 0.5, 0.75, 0.9, 0.975]`, stating which quantile i
 A numeric value representing the value of the quantile or mean prediction.
 
 For example, if `quantile` is 0.3 and `value` is 10, then this row is saying that the 30% quantile of the predictive distribution is 10. If `type` is `"mean"` and `value` is 15, then this row is saying that the predictive mean from this model is 15.
-
-Upon submission, [automated checks](https://github.com/KITmetricslab/RESPINOW-Hub/wiki/Validation-Checks) will run to make sure your files correspond to the technical requirements. If problems occur, hopefully informative error messages will be posted below your pull request.
