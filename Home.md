@@ -14,6 +14,6 @@ You can find entries on the following topics:
 
 - [Truth data](https://github.com/KITmetricslab/RESPINOW-Hub/wiki/Truth-data) provides an overview of the seven-day hospitalization incidence data we are using and the pre-processing we have applied.
 - [Targets](https://github.com/KITmetricslab/RESPINOW-Hub/wiki/Targets) describes the nowcast/forecast targets we have defined for this project.
-- [Data format](https://github.com/KITmetricslab/RESPINOW-Hub/wiki/Data-format) summarizes the standardized format in which nowcasts need to be submitted.
+- [Submission format](https://github.com/KITmetricslab/RESPINOW-Hub/wiki/Submission-format) summarizes the standardized format in which nowcasts need to be submitted.
 - [Submission](https://github.com/KITmetricslab/RESPINOW-Hub/wiki/Submission) describes the submission procedure via GitHub pull requests.
 - At submission, a number of automated checks are run to ensure your file is in the right format. Details on these can be found in [Validation checks](https://github.com/KITmetricslab/RESPINOW-Hub/wiki/Validation-checks).
