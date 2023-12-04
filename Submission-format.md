@@ -53,3 +53,5 @@ A value in `[0.025, 0.1, 0.25, 0.5, 0.75, 0.9, 0.975]`, stating which quantile i
 A numeric value representing the value of the quantile or mean prediction.
 
 For example, if `quantile` is 0.3 and `value` is 10, then this row is saying that the 30% quantile of the predictive distribution is 10. If `type` is `"mean"` and `value` is 15, then this row is saying that the predictive mean from this model is 15.
+
+Upon submission, [automated checks](https://github.com/KITmetricslab/RESPINOW-Hub/wiki/Validation-Checks) will run to make sure your files correspond to the technical requirements. If problems occur, hopefully informative error messages will be posted below your pull request.
