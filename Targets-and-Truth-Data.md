@@ -1,0 +1,3 @@
+The RespiNow Hub addresses both nowcasting and short-term forecasting of various epidemiological indicators.
+
+- *Nowcasting* addresses the statistical correction of partial/preliminary data. It is common for real-time surveillance data to be completed or revised restrospectively. This is because by the time a new version of a surveillance data set is published, not all relevant reports will already have been received by the organization curating the data
