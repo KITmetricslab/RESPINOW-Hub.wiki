@@ -1,3 +1,13 @@
 The RespiNow Hub addresses both nowcasting and short-term forecasting of various epidemiological indicators.
 
-- *Nowcasting* addresses the statistical correction of partial/preliminary data. It is common for real-time surveillance data to be completed or revised restrospectively. This is because by the time a new version of a surveillance data set is published, not all relevant reports will already have been received by the organization curating the data
+- *Nowcasting* addresses the statistical correction of partial/preliminary data. It is common for real-time surveillance data to be completed or revised restrospectively. This is because by the time a new version of a surveillance data set is published, not all relevant reports will already have been received by the organization curating the data. Later versions of the data set will be updated with the additional information. Nowcasting typically, but not necessarily, corresponds to upward correction of data to account for delayed reports.
+- *Forecasting* concerns the future epidemiological development and thus time points for which not even partial data is currently available.
+
+As submissions are due on Thursdays, but reporting weeks (i.e., the week definition used in RKI's surveillance data) are from Monday through Sunday, we require a convention on how to index the weeks:
+
+- The Sunday *preceding* the Thursday of submission is horizon 0 and is usually a nowcasting task (i.e., statistical correction of data points which already exist, but may still be subject to revisions).
+- The Sunday *following* the Thursday of submission is horizon 1 and usually a forecasting task (i.e., prediction of data points which are not even partially known).
+- The Sundays of previous weeks, indexed by horizons -1, -2,... correspond to further nowcasting tasks. Due to the definition of our nowcasting targets (see Section [Targets](https://github.com/KITmetricslab/hospitalization-nowcast-hub/wiki/Targets)) nowcasts should be submitted back until horizon -4.
+- The Sundays of following weeks, indexed by horizons 2, 3, ... correspond to further forecasting tasks. Forecasts are typically only feasible a few weeks into the future and we are not planning to display forecasts more than 4 weeks into the future (more likely focusing on 2 weeks ahead).
+
+Note that for some data sources (notably SurvStat) the data set available on Thursday already contains partial data for the ongoing week, i.e., contains a strongly incomplete data point which we label with the date of the following Sunday. Horizon 1 can then be treated like a nowcasting problem, even though the `target_end_date` is in the future.
