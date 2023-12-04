@@ -36,14 +36,7 @@ The date corresponding to the end time of the target, in `YYYY-MM-DD` format. As
 
 ### `horizon`
 
-Values in the `horizon` column must be an integer. As submissions are due on Thursdays, but reporting weeks (i.e., the week definition used in RKI's surveillance data) are from Monday through Sunday, we require a convention on how to index the weeks:
-
-- The Sunday *preceding* the Thursday of submission is horizon 0 and is usually a nowcasting task (i.e., statistical correction of data points which already exist, but may still be subject to revisions).
-- The Sunday *following* the Thursday of submission is horizon 1 and usually a forecasting task (i.e., prediction of data points which are not even partially known).
-- The Sundays of previous weeks, indexed by horizons -1, -2,... correspond to further nowcasting tasks. Due to the definition of our nowcasting targets (see Section [Targets](https://github.com/KITmetricslab/hospitalization-nowcast-hub/wiki/Targets)) nowcasts should be submitted back until horizon -4.
-- The Sundays of following weeks, indexed by horizons 2, 3, ... correspond to further forecasting tasks. Forecasts are typically only feasible a few weeks into the future and we are not planning to display forecasts more than 4 weeks into the future (more likely focusing on 2 weeks ahead).
-
-Note that for some data sources (notably SurvStat) the data set available on Thursday already contains partial data for the ongoing week, i.e., contains a strongly incomplete data point which we label with the date of the following Sunday. Horizon 1 can then be treated like a nowcasting problem, even though the `target_end_date` is in the future.
+Values in the `horizon` column must be an integer. As submissions are due on Thursdays, but reporting weeks (i.e., the week definition used in RKI's surveillance data) are from Monday through Sunday, we require a convention on how to index the weeks (see Section [Targets](https://github.com/KITmetricslab/hospitalization-nowcast-hub/wiki/Targets) for details). Put shortly, we denote the Sunday *preceding* the Thursday of submission by horizon 0 and the Sunday *following* the Thursday of submission by horizon 1. Sundays before and after these two are indexed by -1, -2, ... and 1, 2, ..., respectively.
 
 Note that in previous Hubs we used a variable `target` which contained entries like `"N day ahead inc hosp". As all information other than the horizon would be redundant and as this format has proven tedious to handle, we switched to an integer-valued column `horizon`.
 
