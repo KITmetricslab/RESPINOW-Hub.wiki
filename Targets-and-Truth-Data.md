@@ -1,4 +1,4 @@
-The RespiNow Hub addresses both nowcasting and short-term forecasting of various epidemiological indicators.
+The RespiNow Hub addresses both nowcasting and short-term forecasting of various epidemiological indicators. These are detailed in a separate entry.
 
 ## Nowcasting and short-term forecasting
 
