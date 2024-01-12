@@ -11,7 +11,7 @@ As submissions are due on Thursdays, but reporting weeks (i.e., the week definit
 
 - The Sunday **preceding** the Thursday of submission is horizon 0 and is usually a nowcasting task (i.e., statistical correction of data points which already exist, but may still be subject to revisions).
 - The Sunday **following** the Thursday of submission is horizon 1 and usually a forecasting task (i.e., prediction of data points which are not even partially known).
-- The Sundays of previous weeks, indexed by horizons -1, -2,... correspond to further nowcasting tasks. Due to the definition of our nowcasting targets (see Section [Targets](https://github.com/KITmetricslab/hospitalization-nowcast-hub/wiki/Targets)) nowcasts should be submitted back until horizon -4.
+- The Sundays of previous weeks, indexed by horizons -1, -2,-3 correspond to further nowcasting tasks. Due to the definition of our nowcasting targets (see Section [Targets](https://github.com/KITmetricslab/hospitalization-nowcast-hub/wiki/Targets)) nowcasts should be submitted back until horizon -3.
 - The Sundays of following weeks, indexed by horizons 2, 3, ... correspond to further forecasting tasks. Forecasts are typically only feasible a few weeks into the future and we are not planning to display forecasts more than 4 weeks into the future (more likely focusing on 2 weeks ahead).
 
 Note that for some data sources (notably SurvStat) the data set available on Thursday already contains partial data for the ongoing week, i.e., contains a strongly incomplete data point which we label with the date of the following Sunday. Horizon 1 can then be treated like a nowcasting problem, even though the `target_end_date` is in the future.
